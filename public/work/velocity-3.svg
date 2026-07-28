@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+  <defs>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+  <rect width="1600" height="1200" fill="#1E2630"/>
+  <g transform="rotate(-18 800 600)"><rect x="-400" y="-300" width="2400" height="200" fill="#0C0E12" opacity="1"/><rect x="-400" y="-54" width="2400" height="130" fill="#EDEBE2" opacity="0.9"/><rect x="-400" y="122" width="2400" height="90" fill="#5B7C99" opacity="1"/><rect x="-400" y="258" width="2400" height="170" fill="#EDEBE2" opacity="0.3"/><rect x="-400" y="474" width="2400" height="110" fill="#0C0E12" opacity="1"/><rect x="-400" y="630" width="2400" height="60" fill="#EDEBE2" opacity="0.65"/></g><circle cx="1240" cy="820" r="120" fill="#5B7C99"/><text x="1240" y="852" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="88" fill="#1E2630">07</text>
+  <text x="150" y="150" font-family="'Courier New', Courier, monospace" font-size="26" fill="#EDEBE2" opacity="0.65" letter-spacing="6">SCREEN/07 — VELOCITY</text>
+  <text x="1450" y="150" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="26" fill="#EDEBE2" opacity="0.65" letter-spacing="6">VIDEO EDITING — 2024</text>
+  <text x="150" y="1052" font-family="'Courier New', Courier, monospace" font-size="24" fill="#EDEBE2" opacity="0.45" letter-spacing="6">SCREENTIME MEDIA®</text>
+  <path d="M 142 96 L 96 96 L 96 142" stroke="#EDEBE2" stroke-width="3" fill="none" opacity="0.8"/><path d="M 1458 96 L 1504 96 L 1504 142" stroke="#EDEBE2" stroke-width="3" fill="none" opacity="0.8"/><path d="M 142 1104 L 96 1104 L 96 1058" stroke="#EDEBE2" stroke-width="3" fill="none" opacity="0.8"/><path d="M 1458 1104 L 1504 1104 L 1504 1058" stroke="#EDEBE2" stroke-width="3" fill="none" opacity="0.8"/>
+  <rect width="1600" height="1200" filter="url(#grain)" opacity="0.08"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+  <defs>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+  <rect width="1600" height="1200" fill="#232A1F"/>
+  <rect x="96" y="180" width="118" height="700" fill="#0D100C"/><rect x="228" y="180" width="144" height="700" fill="#F0EDE3"/><rect x="386" y="180" width="66" height="700" fill="#0D100C"/><rect x="466" y="60" width="40" height="820" fill="#9DB47C"/><rect x="520" y="240" width="118" height="640" fill="#0D100C"/><rect x="652" y="60" width="118" height="820" fill="#F0EDE3"/><rect x="784" y="180" width="118" height="700" fill="#0D100C"/><rect x="916" y="120" width="118" height="760" fill="#0D100C"/><rect x="1048" y="240" width="66" height="640" fill="#0D100C"/><rect x="1128" y="120" width="144" height="760" fill="#9DB47C"/><rect x="1286" y="240" width="66" height="640" fill="#0D100C"/><rect x="1366" y="180" width="138" height="700" fill="#0D100C"/><rect x="96" y="920" width="1408" height="4" fill="#F0EDE3"/><polygon points="660,920 638,962 682,962" fill="#9DB47C"/><text x="1504" y="1060" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="44" fill="#F0EDE3" letter-spacing="6">00:15:38:19</text>
+  <text x="150" y="150" font-family="'Courier New', Courier, monospace" font-size="26" fill="#F0EDE3" opacity="0.65" letter-spacing="6">SCREEN/04 — KICKS &amp; CO.</text>
+  <text x="1450" y="150" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="26" fill="#F0EDE3" opacity="0.65" letter-spacing="6">MOTION DESIGN — 2026</text>
+  <text x="150" y="1052" font-family="'Courier New', Courier, monospace" font-size="24" fill="#F0EDE3" opacity="0.45" letter-spacing="6">SCREENTIME MEDIA®</text>
+  <path d="M 142 96 L 96 96 L 96 142" stroke="#F0EDE3" stroke-width="3" fill="none" opacity="0.8"/><path d="M 1458 96 L 1504 96 L 1504 142" stroke="#F0EDE3" stroke-width="3" fill="none" opacity="0.8"/><path d="M 142 1104 L 96 1104 L 96 1058" stroke="#F0EDE3" stroke-width="3" fill="none" opacity="0.8"/><path d="M 1458 1104 L 1504 1104 L 1504 1058" stroke="#F0EDE3" stroke-width="3" fill="none" opacity="0.8"/>
+  <rect width="1600" height="1200" filter="url(#grain)" opacity="0.08"/>
+</svg>

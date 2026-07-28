@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+  <defs>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+  <rect width="1600" height="1200" fill="#33270F"/>
+  <rect x="220" y="160" width="1160" height="880" fill="none" stroke="#F0EADC" stroke-width="3"/><rect x="320" y="260" width="960" height="680" fill="#141109"/><rect x="420" y="360" width="760" height="480" fill="#F0EADC"/><text x="800" y="700" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="330" fill="#33270F" letter-spacing="-8">HT</text><rect x="1152" y="212" width="96" height="96" fill="#C96B32"/><text x="800" y="930" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="38" fill="#F0EADC" opacity="0.75" letter-spacing="8">HARVEST TABLE</text>
+  <text x="150" y="150" font-family="'Courier New', Courier, monospace" font-size="26" fill="#F0EADC" opacity="0.65" letter-spacing="6">SCREEN/06 — HARVEST TABLE</text>
+  <text x="1450" y="150" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="26" fill="#F0EADC" opacity="0.65" letter-spacing="6">GRAPHIC DESIGN — 2025</text>
+  <text x="150" y="1052" font-family="'Courier New', Courier, monospace" font-size="24" fill="#F0EADC" opacity="0.45" letter-spacing="6">SCREENTIME MEDIA®</text>
+  <path d="M 142 96 L 96 96 L 96 142" stroke="#F0EADC" stroke-width="3" fill="none" opacity="0.8"/><path d="M 1458 96 L 1504 96 L 1504 142" stroke="#F0EADC" stroke-width="3" fill="none" opacity="0.8"/><path d="M 142 1104 L 96 1104 L 96 1058" stroke="#F0EADC" stroke-width="3" fill="none" opacity="0.8"/><path d="M 1458 1104 L 1504 1104 L 1504 1058" stroke="#F0EADC" stroke-width="3" fill="none" opacity="0.8"/>
+  <rect width="1600" height="1200" filter="url(#grain)" opacity="0.08"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+  <defs>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+  <rect width="1600" height="1200" fill="#0D100C"/>
+  <g transform="translate(-800.0000000000001, -450.00000000000006) scale(1.85)"><rect x="96" y="60" width="144" height="820" fill="#232A1F"/><rect x="254" y="60" width="40" height="820" fill="#F0EDE3"/><rect x="308" y="120" width="92" height="760" fill="#232A1F"/><rect x="414" y="60" width="40" height="820" fill="#9DB47C"/><rect x="468" y="60" width="144" height="820" fill="#232A1F"/><rect x="626" y="240" width="118" height="640" fill="#F0EDE3"/><rect x="758" y="120" width="40" height="760" fill="#232A1F"/><rect x="812" y="240" width="144" height="640" fill="#232A1F"/><rect x="970" y="120" width="92" height="760" fill="#232A1F"/><rect x="1076" y="60" width="92" height="820" fill="#9DB47C"/><rect x="1182" y="180" width="40" height="700" fill="#232A1F"/><rect x="1236" y="60" width="92" height="820" fill="#232A1F"/><rect x="1342" y="180" width="40" height="700" fill="#232A1F"/><rect x="1396" y="240" width="108" height="640" fill="#F0EDE3"/><rect x="96" y="920" width="1408" height="4" fill="#F0EDE3"/><polygon points="480,920 458,962 502,962" fill="#9DB47C"/><text x="1504" y="1060" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="44" fill="#F0EDE3" letter-spacing="6">01:18:26:15</text></g>
+  <rect width="1600" height="1200" filter="url(#grain)" opacity="0.08"/>
+</svg>
