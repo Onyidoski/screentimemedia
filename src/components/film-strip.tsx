@@ -22,7 +22,7 @@ export default function FilmStrip({ className = "" }: { className?: string }) {
 
   return (
     <div className={`overflow-hidden border-y border-line ${className}`}>
-      <div className="flex w-max animate-marquee-slow">
+      <div className="flex w-max animate-marquee-slow-reverse">
         {strip("a")}
         {strip("b")}
       </div>
